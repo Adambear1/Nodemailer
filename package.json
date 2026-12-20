@@ -19,9 +19,9 @@
   },
   "homepage": "https://github.com/Adambear1/Nodemailer#readme",
   "dependencies": {
-    "body-parser": "^1.19.0",
+    "body-parser": "^1.20.9",
     "dotenv": "^8.2.0",
-    "express": "^4.17.3",
+    "express": "^4.22.3",
     "express-handlebars": "^9.0.6",
     "helmet": "^3.23.3",
     "inquirer": "^7.2.0",
