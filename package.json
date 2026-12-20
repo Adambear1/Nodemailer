@@ -22,10 +22,10 @@
     "body-parser": "^1.19.0",
     "dotenv": "^8.2.0",
     "express": "^4.17.3",
-    "express-handlebars": "^4.0.4",
+    "express-handlebars": "^9.0.6",
     "helmet": "^3.23.3",
     "inquirer": "^7.2.0",
     "nexmo": "^2.8.0",
-    "nodemailer": "^6.4.16"
+    "nodemailer": "^10.1.4"
   }
 }
