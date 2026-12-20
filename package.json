@@ -24,7 +24,7 @@
     "express": "^4.22.3",
     "express-handlebars": "^9.0.6",
     "helmet": "^3.23.3",
-    "inquirer": "^7.2.0",
+    "inquirer": "^16.0.1",
     "nexmo": "^2.8.0",
     "nodemailer": "^10.1.4"
   }
